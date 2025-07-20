@@ -1,0 +1,3 @@
+[console_scripts]
+osint-scan = osint_scanner.cli:main
+
