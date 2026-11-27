@@ -83,11 +83,9 @@ osint-scan github_user123
 This tool is for authorized investigative and research purposes only. Always ensure you have proper consent or legal justification to perform recon or investigate a target. Misuse may lead to legal consequences.
 
 🧬 Credits
-Crafted with care by Sanctification Yeboah (SAY-B) 💻
+Crafted with care by Sanctification Yeboah (SAY-B)
 Designed to empower analysts across red and blue teams.
 Be ethical. Be curious. Be vigilant.
 
----
-Want help turning this into a GitHub repo structure with badges and pre-commit hooks next? Let’s turn this into a flagship toolkit 🛡️
 
 
